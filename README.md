@@ -10,3 +10,6 @@ Para mais detalhes sobre a execução do desafio, acesse o arquivo: `kaggle-hous
 2. Abra o arquivo `kaggle-house-prices.ipynb` no Google Colab ou Jupyter local com pandas, numpy, scipy, matplotlib, seaborn, scikit-learn ≥ 1.2.
 3. Execute todas as células em ordem a partir do Ambiente de Execução.
 4. Envie os arquivos `train.csv` e `test.csv` quando solicitado na célula de Carregamento de Dados, na etapa 3.
+
+## Vídeo do Youtube:
+https://youtu.be/sIWWgiPjW6w
